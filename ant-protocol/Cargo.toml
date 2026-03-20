@@ -17,7 +17,7 @@ rpc = ["tonic", "prost"]
 ant-build-info = { path = "../ant-build-info", version = "0.1.27" }
 ant-evm = { path = "../ant-evm", version = "0.1.14" }
 bls = { package = "blsttc", version = "8.0.1" }
-bytes = { version = "1.0.1", features = ["serde"] }
+bytes = { version = "1.11.1", features = ["serde"] }
 color-eyre = "0.6.3"
 crdts = { version = "7.3", default-features = false, features = ["merkle"] }
 custom_debug = "~0.6.1"

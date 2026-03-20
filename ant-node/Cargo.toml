@@ -31,7 +31,7 @@ ant-protocol = { path = "../ant-protocol", version = "1.0.5" }
 ant-service-management = { path = "../ant-service-management", version = "0.4.13" }
 async-trait = "0.1"
 bls = { package = "blsttc", version = "8.0.1" }
-bytes = { version = "1.0.1", features = ["serde"] }
+bytes = { version = "1.11.1", features = ["serde"] }
 clap = { version = "4.2.1", features = ["derive"] }
 crdts = { version = "7.3", default-features = false, features = ["merkle"] }
 chrono = "~0.4.19"
@@ -73,7 +73,7 @@ tonic = { version = "0.6.2" }
 tracing = { version = "~0.1.26" }
 tracing-appender = "~0.2.0"
 tracing-opentelemetry = { version = "0.21", optional = true }
-tracing-subscriber = { version = "0.3.17", features = ["env-filter"] }
+tracing-subscriber = { version = "0.3.20", features = ["env-filter"] }
 walkdir = "~2.5.0"
 xor_name = "5.0.0"
 
